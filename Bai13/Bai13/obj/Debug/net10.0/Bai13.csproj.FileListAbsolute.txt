@@ -1,0 +1,15 @@
+D:\Ngocanh_C#\BaiTap_Linq\Bai13\Bai13\bin\Debug\net10.0\Bai13.exe
+D:\Ngocanh_C#\BaiTap_Linq\Bai13\Bai13\bin\Debug\net10.0\Bai13.deps.json
+D:\Ngocanh_C#\BaiTap_Linq\Bai13\Bai13\bin\Debug\net10.0\Bai13.runtimeconfig.json
+D:\Ngocanh_C#\BaiTap_Linq\Bai13\Bai13\bin\Debug\net10.0\Bai13.dll
+D:\Ngocanh_C#\BaiTap_Linq\Bai13\Bai13\bin\Debug\net10.0\Bai13.pdb
+D:\Ngocanh_C#\BaiTap_Linq\Bai13\Bai13\obj\Debug\net10.0\Bai13.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ngocanh_C#\BaiTap_Linq\Bai13\Bai13\obj\Debug\net10.0\Bai13.AssemblyInfoInputs.cache
+D:\Ngocanh_C#\BaiTap_Linq\Bai13\Bai13\obj\Debug\net10.0\Bai13.AssemblyInfo.cs
+D:\Ngocanh_C#\BaiTap_Linq\Bai13\Bai13\obj\Debug\net10.0\Bai13.csproj.CoreCompileInputs.cache
+D:\Ngocanh_C#\BaiTap_Linq\Bai13\Bai13\obj\Debug\net10.0\Bai13.sourcelink.json
+D:\Ngocanh_C#\BaiTap_Linq\Bai13\Bai13\obj\Debug\net10.0\Bai13.dll
+D:\Ngocanh_C#\BaiTap_Linq\Bai13\Bai13\obj\Debug\net10.0\refint\Bai13.dll
+D:\Ngocanh_C#\BaiTap_Linq\Bai13\Bai13\obj\Debug\net10.0\Bai13.pdb
+D:\Ngocanh_C#\BaiTap_Linq\Bai13\Bai13\obj\Debug\net10.0\Bai13.genruntimeconfig.cache
+D:\Ngocanh_C#\BaiTap_Linq\Bai13\Bai13\obj\Debug\net10.0\ref\Bai13.dll
