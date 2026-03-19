@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Ngocanh_C#\\BaiTap_Linq\\Bai12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA06C43F-0880-4AC0-AC78-E4582108F60B}|Bai12\\Bai12.csproj|d:\\ngocanh_c#\\baitap_linq\\bai12\\bai12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA06C43F-0880-4AC0-AC78-E4582108F60B}|Bai12\\Bai12.csproj|solutionrelative:bai12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Ngocanh_C#\\BaiTap_Linq\\Bai12\\Bai12\\Program.cs",
+              "RelativeDocumentMoniker": "Bai12\\Program.cs",
+              "ToolTip": "D:\\Ngocanh_C#\\BaiTap_Linq\\Bai12\\Bai12\\Program.cs",
+              "RelativeToolTip": "Bai12\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T18:05:46.719Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
