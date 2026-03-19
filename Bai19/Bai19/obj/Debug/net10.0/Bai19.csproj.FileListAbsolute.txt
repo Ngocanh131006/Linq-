@@ -1,0 +1,15 @@
+D:\Ngocanh_C#\BaiTap_Linq\Bai19\Bai19\bin\Debug\net10.0\Bai19.exe
+D:\Ngocanh_C#\BaiTap_Linq\Bai19\Bai19\bin\Debug\net10.0\Bai19.deps.json
+D:\Ngocanh_C#\BaiTap_Linq\Bai19\Bai19\bin\Debug\net10.0\Bai19.runtimeconfig.json
+D:\Ngocanh_C#\BaiTap_Linq\Bai19\Bai19\bin\Debug\net10.0\Bai19.dll
+D:\Ngocanh_C#\BaiTap_Linq\Bai19\Bai19\bin\Debug\net10.0\Bai19.pdb
+D:\Ngocanh_C#\BaiTap_Linq\Bai19\Bai19\obj\Debug\net10.0\Bai19.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ngocanh_C#\BaiTap_Linq\Bai19\Bai19\obj\Debug\net10.0\Bai19.AssemblyInfoInputs.cache
+D:\Ngocanh_C#\BaiTap_Linq\Bai19\Bai19\obj\Debug\net10.0\Bai19.AssemblyInfo.cs
+D:\Ngocanh_C#\BaiTap_Linq\Bai19\Bai19\obj\Debug\net10.0\Bai19.csproj.CoreCompileInputs.cache
+D:\Ngocanh_C#\BaiTap_Linq\Bai19\Bai19\obj\Debug\net10.0\Bai19.sourcelink.json
+D:\Ngocanh_C#\BaiTap_Linq\Bai19\Bai19\obj\Debug\net10.0\Bai19.dll
+D:\Ngocanh_C#\BaiTap_Linq\Bai19\Bai19\obj\Debug\net10.0\refint\Bai19.dll
+D:\Ngocanh_C#\BaiTap_Linq\Bai19\Bai19\obj\Debug\net10.0\Bai19.pdb
+D:\Ngocanh_C#\BaiTap_Linq\Bai19\Bai19\obj\Debug\net10.0\Bai19.genruntimeconfig.cache
+D:\Ngocanh_C#\BaiTap_Linq\Bai19\Bai19\obj\Debug\net10.0\ref\Bai19.dll
