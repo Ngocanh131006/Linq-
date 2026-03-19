@@ -1,0 +1,15 @@
+D:\Ngocanh_C#\BaiTap_Linq\Bai18\Bai18\bin\Debug\net10.0\Bai18.exe
+D:\Ngocanh_C#\BaiTap_Linq\Bai18\Bai18\bin\Debug\net10.0\Bai18.deps.json
+D:\Ngocanh_C#\BaiTap_Linq\Bai18\Bai18\bin\Debug\net10.0\Bai18.runtimeconfig.json
+D:\Ngocanh_C#\BaiTap_Linq\Bai18\Bai18\bin\Debug\net10.0\Bai18.dll
+D:\Ngocanh_C#\BaiTap_Linq\Bai18\Bai18\bin\Debug\net10.0\Bai18.pdb
+D:\Ngocanh_C#\BaiTap_Linq\Bai18\Bai18\obj\Debug\net10.0\Bai18.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ngocanh_C#\BaiTap_Linq\Bai18\Bai18\obj\Debug\net10.0\Bai18.AssemblyInfoInputs.cache
+D:\Ngocanh_C#\BaiTap_Linq\Bai18\Bai18\obj\Debug\net10.0\Bai18.AssemblyInfo.cs
+D:\Ngocanh_C#\BaiTap_Linq\Bai18\Bai18\obj\Debug\net10.0\Bai18.csproj.CoreCompileInputs.cache
+D:\Ngocanh_C#\BaiTap_Linq\Bai18\Bai18\obj\Debug\net10.0\Bai18.sourcelink.json
+D:\Ngocanh_C#\BaiTap_Linq\Bai18\Bai18\obj\Debug\net10.0\Bai18.dll
+D:\Ngocanh_C#\BaiTap_Linq\Bai18\Bai18\obj\Debug\net10.0\refint\Bai18.dll
+D:\Ngocanh_C#\BaiTap_Linq\Bai18\Bai18\obj\Debug\net10.0\Bai18.pdb
+D:\Ngocanh_C#\BaiTap_Linq\Bai18\Bai18\obj\Debug\net10.0\Bai18.genruntimeconfig.cache
+D:\Ngocanh_C#\BaiTap_Linq\Bai18\Bai18\obj\Debug\net10.0\ref\Bai18.dll
